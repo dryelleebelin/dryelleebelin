@@ -62,7 +62,7 @@ No dia a dia, atuo no desenvolvimento front-end de sistemas e sites de uma empre
 | **Portfólio** | Portfólio pessoal com meus principais projetos e experiências. | React, Vite, TypeScript, Tailwind CSS | [Repositório](https://github.com/dryelleebelin/dryelleebelin-website) · [Demo](https://dryelleebelin.vercel.app/) |
 | **BookHive** | E-commerce de livros moderno e responsivo, em desenvolvimento, com descoberta de livros, filtros, carrinho e checkout simulado. | Next.js, TypeScript, Tailwind CSS, Jest, Testing Library | [Repositório](https://github.com/dryelleebelin/bookhive) · [Demo](https://bookhive-web.vercel.app/) |
 | **NFT Marketplace** | Landing page moderna e responsiva, com foco em UI, UX e animações suaves. | Next.js, TypeScript, Tailwind CSS, Motion | [Repositório](https://github.com/dryelleebelin/nft-landing-page) · [Demo](https://nft-landing-ui.vercel.app) |
-| **Projetos** | Coleção de projetos web: CineStream, The Rick and Morty, Landing Page Barber e Chamados Clientes. | HTML, CSS, JavaScript | [Repositório](https://github.com/dryelleebelin/projetos) |
+| **Projetos** | Coleção de projetos web: CineStream, The Rick and Morty, Landing Page Barber e Chamados Clientes. | HTML, CSS, Sass, JavaScript, React | [Repositório](https://github.com/dryelleebelin/projetos) |
 
 ## 📊 GitHub
 
