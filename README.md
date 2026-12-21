@@ -1,86 +1,81 @@
-<img src="https://img.shields.io/static/v1?label=Overview&message=DryelleEbelin&color=A0A0A0&style=for-the-badge&logo=GitHub" alt="Static GitHub">
+<div align="center">
 
-<img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" alt="ilustração de um computador" min-width="400px" max-width="400px" width="400px" align="right">
-<!-- <img src="https://github.com/Kiran1689/kiran1689/blob/main/Skills_Animation_Dark.gif" alt="ilustração de um computador" min-width="400px" max-width="400px" width="400px" align="right"> -->
+# Dryelle Ebelin
 
-<p align="left">
-  <strong>Desenvolvedora Front-end focada em Web e Mobile.</strong><br>
-  Transformo conceitos em interfaces claras, rápidas e eficientes, sempre buscando aprender algo novo e elevar a qualidade do que construo.
-</p>
+### Desenvolvedora Front-end Pleno II
 
-### Minhas stacks
-<div style="display: inline_block">
-  <img align="center" alt="ReactJS" height="38" width="40" src="https://img.icons8.com/officel/256/react.png">
-  <img align="center" alt="JavaScript" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Typescript" height="42" width="40" src="https://img.icons8.com/?size=256&id=nCj4PvnCO0tZ&format=png">
-  <img align="center" alt="Next.js" height="40" width="40" src="https://img.icons8.com/?size=256&id=yUdJlcKanVbh&format=png">
-  <img align="center" alt="HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Sass" height="30" width="40" src="https://img.icons8.com/?size=48&id=QBqFNfPPB2Kx&format=png">
-  <img align="center" alt="Tailwind Css" height="35" width="42" src="https://img.icons8.com/?size=100&id=CIAZz2CYc6Kc&format=png&color=000000">
-  <img align="center" alt="Bootstrap" height="" width="42" src="https://img.icons8.com/?size=100&id=84710&format=png&color=000000">
-  <img align="center" alt="C#" height="40" width="42" src="https://img.icons8.com/color/512/c-sharp-logo.png">
-  <img align="center" alt="SQL" height="34" width="38" src="https://img.icons8.com/external-soft-fill-juicy-fish/256/external-sql-coding-and-development-soft-fill-soft-fill-juicy-fish.png">
-  <img align="center" alt="Jest React" height="35" width="42" src="https://img.icons8.com/?size=256&id=bp24DwGXJDyT&format=png">
-  <img align="center" alt="Python" height="35" width="42" src="https://img.icons8.com/?size=100&id=13441&format=png&color=000000">
+**React · Next.js · TypeScript**
+
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-dryelleebelin.vercel.app-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://dryelleebelin.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dryelleebelin)
+[![Gmail](https://img.shields.io/badge/Gmail-BB001B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dryellesilva07@gmail.com)
+
 </div>
 
-### Ferramentas e ambientes de desenvolvimento
-<div style="display: inline_block">
-  <img align="center" alt="NodeJs" height="50" width="48" src="https://img.icons8.com/?size=256&id=54087&format=png">
-  <img align="center" alt="Git" height="40" width="44" src="https://img.icons8.com/color/48/000000/git.png">
-  <img align="center" alt="Docker" height="40" width="50" src="https://img.icons8.com/color/48/docker.png">
-  <img align="center" alt="VisualStudiocode" height="30" width="35" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Visual_Studio_Code_1.35_icon.svg/1024px-Visual_Studio_Code_1.35_icon.svg.png">
-  <img align="center" alt="VisualStudio" height="37" width="42" src="https://img.icons8.com/fluency/512/visual-studio.png">
-  <img align="center" alt="Android Studio" height="34" width="34" src="https://img.icons8.com/?size=256&id=1LAX3PYMg2iA&format=png">
-  <img align="center" alt="Figma" height="34" width="34" src="https://img.icons8.com/?size=256&id=zfHRZ6i1Wg0U&format=png">
-  <img align="center" alt="SQL-Server" height="40" width="44" src="https://img.icons8.com/color/256/microsoft-sql-server.png">
-  <img align="center" alt="MySQL" height="40" width="44" src="https://img.icons8.com/color/256/mysql-logo.png">
-  <img align="center" alt="PostgreSQL" height="34" width="38" src="https://img.icons8.com/?size=256&id=38561&format=png">
-  <img align="center" alt="Firebase" height="34" width="34" src="https://img.icons8.com/?size=100&id=62452&format=png&color=000000">
-  <img align="center" alt="Codepen" height="34" width="34" src="https://img.icons8.com/?size=100&id=zO3uMctnm3XD&format=png&color=000000">
-</div>
+---
 
-##
-</br>
+## 👩‍💻 Sobre mim
 
-<div align="start">
+Desenvolvedora Front-end focada em Web e Mobile. Transformo conceitos em interfaces claras, rápidas e eficientes, sempre buscando aprender algo novo e elevar a qualidade do que construo.
+
+No dia a dia, atuo no desenvolvimento front-end de sistemas e sites de uma empresa. Esse trabalho acontece em repositórios da organização, então o gráfico de contribuições do meu perfil reflete essa atividade, enquanto os repositórios públicos reúnem principalmente meus projetos pessoais e de estudo.
+
+## 🛠️ Tecnologias
+
+**Front-end**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Sass](https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
+
+**Ferramentas e ambientes de desenvolvimento**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+![CodePen](https://img.shields.io/badge/CodePen-000000?style=flat-square&logo=codepen&logoColor=white)
+
+**Back-end e dados**
+
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+
+## 🚀 Projetos em destaque
+
+| Projeto | Sobre | Stack | Links |
+| --- | --- | --- | --- |
+| **Portfólio** | Portfólio pessoal com meus principais projetos e experiências. | React, Vite, TypeScript, Tailwind CSS | [Repositório](https://github.com/dryelleebelin/dryelleebelin-website) · [Demo](https://dryelleebelin.vercel.app/) |
+| **BookHive** | E-commerce de livros moderno e responsivo, em desenvolvimento, com descoberta de livros, filtros, carrinho e checkout simulado. | Next.js, TypeScript, Tailwind CSS, Jest, Testing Library | [Repositório](https://github.com/dryelleebelin/bookhive) · [Demo](https://bookhive-web.vercel.app/) |
+| **NFT Marketplace** | Landing page moderna e responsiva, com foco em UI, UX e animações suaves. | Next.js, TypeScript, Tailwind CSS, Motion | [Repositório](https://github.com/dryelleebelin/nft-landing-page) · [Demo](https://nft-landing-ui.vercel.app) |
+| **Projetos** | Coleção de projetos web: CineStream, The Rick and Morty, Landing Page Barber e Chamados Clientes. | HTML, CSS, JavaScript | [Repositório](https://github.com/dryelleebelin/projetos) |
+
+## 📊 GitHub
+
+<div align="center">
   <a href="https://github.com/dryelleebelin">
     <img
-      src="https://github-readme-stats-xi-seven-23.vercel.app/api?username=dryelleebelin&count_private=true&show_icons=true&bg_color=161b22&title_color=dde1e6&text_color=aeb6bf&icon_color=9aa4ad&rank_icon=github&hide=prs,issues,contribs&show=reviews,prs_merged,prs_merged_percentage"
-      height="155em"
-      alt="GitHub Stats"
-    />
-    &nbsp;&nbsp;&nbsp;&nbsp;
-    <img
-      src="https://github-readme-streak-stats-mu-flame.vercel.app/?user=dryelleebelin&background=161b22&ring=9aa4ad&fire=9aa4ad&currStreakNum=dde1e6&sideNums=dde1e6&sideLabels=aeb6bf&dates=aeb6bf&stroke=161b22"
-      height="155em"
-      alt="Streak Stats"
+      src="https://github-readme-stats-xi-seven-23.vercel.app/api?username=dryelleebelin&count_private=true&show_icons=true&bg_color=161b22&title_color=dde1e6&text_color=aeb6bf&icon_color=9aa4ad&rank_icon=github&hide=prs,issues,contribs&show=prs_merged,prs_merged_percentage"
+      height="160"
+      alt="Estatísticas do GitHub"
     />
   </a>
 </div>
 
-<!-- <div>
-  <a href="https://github.com/dryelleebelin">
-    <img height="170em" src="https://github-readme-stats.vercel.app/api?username=dryelleebelin&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>&nbsp;
-    <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dryelleebelin&layout=compact&langs_count=7&theme=dark"/>
-  </a>
-</div> -->
-  
-  ##
-  
-### 🤝 Vamos nos conectar
-Sempre busco novos desafios e oportunidades para evoluir como desenvolvedora. 
-Se você precisa de uma front-end para impulsionar seu projeto, é só me chamar.
-<div id="badges">
-  <a href="https://www.linkedin.com/in/dryelleebelin">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>&nbsp;
-  <a href="mailto:dryellesilva07@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-blue?style=for-the-badge&logo=gmail&logoColor=white&color=bb001b" alt="Email" />
-  </a>&nbsp;
-  <a href="https://www.instagram.com/dryelleebelin">
-    <img src="https://img.shields.io/badge/Instagram-blue?style=for-the-badge&logo=instagram&logoColor=white&color=e95950" alt="Instagram" />
-  </a>
-</div>
-  
+## 🤝 Vamos nos conectar
+
+Sempre busco novos desafios e oportunidades para evoluir como desenvolvedora. Se você precisa de uma front-end para impulsionar seu projeto, é só me chamar pelo [LinkedIn](https://www.linkedin.com/in/dryelleebelin) ou por [e-mail](mailto:dryellesilva07@gmail.com).
