@@ -20,19 +20,19 @@ Gosto de aprender com cada projeto. Para mim, cada entrega é uma chance de ente
 
 ### Web e interface
 
-![React](https://img.shields.io/badge/React-6d4fe0?style=flat&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-4b2fb0?style=flat&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-8b6df0?style=flat&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-6d4fe0?style=flat&logo=javascript&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-4b2fb0?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-8b6df0?style=flat&logo=css3&logoColor=white) ![Sass](https://img.shields.io/badge/Sass-6d4fe0?style=flat&logo=sass&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4b2fb0?style=flat&logo=tailwindcss&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-8b6df0?style=flat&logo=bootstrap&logoColor=white) ![Jest](https://img.shields.io/badge/Jest-6d4fe0?style=flat&logo=jest&logoColor=white)
+<img src="assets/stack/stack-web.svg" alt="React, Next.js, TypeScript, JavaScript, HTML5, CSS3, Sass, Tailwind CSS, Bootstrap, Jest">
 
 ### Mobile
 
-![React Native](https://img.shields.io/badge/React_Native-4b2fb0?style=flat&logo=react&logoColor=white) ![Android Studio](https://img.shields.io/badge/Android_Studio-8b6df0?style=flat&logo=androidstudio&logoColor=white)
+<img src="assets/stack/stack-mobile.svg" alt="React Native, Android Studio">
 
 ### Back-end e dados
 
-![C#](https://img.shields.io/badge/C%23-6d4fe0?style=flat&logo=csharp&logoColor=white) ![Python](https://img.shields.io/badge/Python-4b2fb0?style=flat&logo=python&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-8b6df0?style=flat&logo=nodedotjs&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-6d4fe0?style=flat&logo=microsoftsqlserver&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4b2fb0?style=flat&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-8b6df0?style=flat&logo=postgresql&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-6d4fe0?style=flat&logo=firebase&logoColor=white)
+<img src="assets/stack/stack-backend.svg" alt="C#, Python, Node.js, SQL Server, MySQL, PostgreSQL, Firebase">
 
 ### Ferramentas e ambientes de desenvolvimento
 
-![Git](https://img.shields.io/badge/Git-4b2fb0?style=flat&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-8b6df0?style=flat&logo=docker&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-6d4fe0?style=flat&logo=vscode&logoColor=white) ![Visual Studio](https://img.shields.io/badge/Visual_Studio-4b2fb0?style=flat&logo=visualstudio&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-8b6df0?style=flat&logo=figma&logoColor=white) ![CodePen](https://img.shields.io/badge/CodePen-6d4fe0?style=flat&logo=codepen&logoColor=white)
+<img src="assets/stack/stack-tools.svg" alt="Git, Docker, VS Code, Visual Studio, Figma, CodePen">
 
 ## Contato
 
