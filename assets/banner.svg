@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-label="dryelle.ts: Dryelle Ebelin, Desenvolvedora de Software, Pleno II">
+  <defs>
+    <clipPath id="w"><rect x="1" y="1" width="898" height="298" rx="10"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="898" height="298" rx="10" fill="#faf8ff" stroke="#d9cffa" stroke-width="2"/>
+  <g clip-path="url(#w)">
+    <rect x="1" y="1" width="898" height="44" fill="#f1ecff"/>
+    <line x1="1" y1="45" x2="899" y2="45" stroke="#d9cffa" stroke-width="1"/>
+  </g>
+  <circle cx="26" cy="23" r="6" fill="#c9bcf5"/>
+  <circle cx="48" cy="23" r="6" fill="#b2a0f0"/>
+  <circle cx="70" cy="23" r="6" fill="#9a84ea"/>
+  <rect x="96" y="10" width="104" height="26" rx="4" fill="#ffffff" stroke="#d9cffa"/>
+  <text x="148" y="28" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#5b3fd1">dryelle.ts</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" xml:space="preserve">
+    <g fill="#a99bd8" text-anchor="end">
+      <text x="62" y="92">1</text>
+      <text x="62" y="128">2</text>
+      <text x="62" y="164">3</text>
+      <text x="62" y="200">4</text>
+      <text x="62" y="236">5</text>
+      <text x="62" y="272">6</text>
+    </g>
+    <g fill="#2d1f5e">
+      <text x="86" y="92"><tspan fill="#6d28d9" font-weight="600">const</tspan> <tspan fill="#4b2fb0" font-weight="700">dryelle</tspan> = {</text>
+      <text x="86" y="128">  <tspan fill="#7c5ce8">nome</tspan>: <tspan fill="#9333ea">"Dryelle Ebelin"</tspan>,</text>
+      <text x="86" y="164">  <tspan fill="#7c5ce8">cargo</tspan>: <tspan fill="#9333ea">"Desenvolvedora de Software"</tspan>,</text>
+      <text x="86" y="200">  <tspan fill="#7c5ce8">nivel</tspan>: <tspan fill="#9333ea">"Pleno II"</tspan>,</text>
+      <text x="86" y="236">  <tspan fill="#7c5ce8">foco</tspan>: [<tspan fill="#9333ea">"Sistemas web"</tspan>, <tspan fill="#9333ea">"Aplicativos"</tspan>],</text>
+      <text x="86" y="272">} <tspan fill="#6d28d9" font-weight="600">as const</tspan>;</text>
+    </g>
+  </g>
+</svg>
