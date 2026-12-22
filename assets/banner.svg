@@ -13,7 +13,7 @@
   <rect x="96" y="10" width="104" height="26" rx="4" fill="#ffffff" stroke="#d9cffa"/>
   <text x="148" y="28" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#5b3fd1">dryelle.ts</text>
 
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" xml:space="preserve">
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20">
     <g fill="#a99bd8" text-anchor="end">
       <text x="62" y="92">1</text>
       <text x="62" y="128">2</text>
@@ -24,10 +24,10 @@
     </g>
     <g fill="#2d1f5e">
       <text x="86" y="92"><tspan fill="#6d28d9" font-weight="600">const</tspan> <tspan fill="#4b2fb0" font-weight="700">dryelle</tspan> = {</text>
-      <text x="86" y="128">  <tspan fill="#7c5ce8">nome</tspan>: <tspan fill="#9333ea">"Dryelle Ebelin"</tspan>,</text>
-      <text x="86" y="164">  <tspan fill="#7c5ce8">cargo</tspan>: <tspan fill="#9333ea">"Desenvolvedora de Software"</tspan>,</text>
-      <text x="86" y="200">  <tspan fill="#7c5ce8">nivel</tspan>: <tspan fill="#9333ea">"Pleno II"</tspan>,</text>
-      <text x="86" y="236">  <tspan fill="#7c5ce8">foco</tspan>: [<tspan fill="#9333ea">"Sistemas web"</tspan>, <tspan fill="#9333ea">"Aplicativos"</tspan>],</text>
+      <text x="110" y="128"><tspan fill="#7c5ce8">nome</tspan>: <tspan fill="#9333ea">"Dryelle Ebelin"</tspan>,</text>
+      <text x="110" y="164"><tspan fill="#7c5ce8">cargo</tspan>: <tspan fill="#9333ea">"Desenvolvedora de Software"</tspan>,</text>
+      <text x="110" y="200"><tspan fill="#7c5ce8">nivel</tspan>: <tspan fill="#9333ea">"Pleno II"</tspan>,</text>
+      <text x="110" y="236"><tspan fill="#7c5ce8">foco</tspan>: [<tspan fill="#9333ea">"Sistemas web"</tspan>, <tspan fill="#9333ea">"Aplicativos"</tspan>],</text>
       <text x="86" y="272">} <tspan fill="#6d28d9" font-weight="600">as const</tspan>;</text>
     </g>
   </g>
