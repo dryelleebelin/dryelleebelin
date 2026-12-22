@@ -1,18 +1,18 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="dryelle.ts: Dryelle Ebelin, Desenvolvedora de Software, Pleno II" width="100%">
+  <img src="assets/banner.svg" alt="dryelle.ts: Dryelle Ebelin, Desenvolvedora de Software, front-end e back-end" width="100%">
 </div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Pleno_II-6d4fe0?style=flat" alt="Pleno II">
-  <img src="https://img.shields.io/badge/Web_e_Mobile-8b6df0?style=flat" alt="Web e Mobile">
-  <img src="https://img.shields.io/badge/S%C3%A3o_Paulo,_Brasil-4b2fb0?style=flat" alt="São Paulo, Brasil">
+  <img src="https://img.shields.io/badge/Web_e_Mobile-111111?style=flat" alt="Web e Mobile">
+  <img src="https://img.shields.io/badge/Front--end_e_Back--end-111111?style=flat" alt="Front-end e Back-end">
+  <img src="https://img.shields.io/badge/S%C3%A3o_Paulo,_Brasil-111111?style=flat" alt="São Paulo, Brasil">
 </p>
 
 ## Sobre mim
 
 Código é a minha forma de traduzir ideias em coisas que funcionam. Entre a ideia e a tela existe uma série de decisões invisíveis, e é nelas que gosto de caprichar.
 
-Sou desenvolvedora de software Pleno II e acredito que um bom sistema é aquele que une clareza, rapidez e qualidade, sem abrir mão de nenhuma delas. Esse é o critério que levo para o desenvolvimento de sistemas web e de aplicativos, do conceito à entrega.
+Sou desenvolvedora de software e acredito que um bom sistema é aquele que une clareza, rapidez e qualidade, sem abrir mão de nenhuma delas. Esse é o critério que levo para o desenvolvimento de sistemas web e de aplicativos, do conceito à entrega.
 
 Gosto de aprender com cada projeto. Para mim, cada entrega é uma chance de entender algo novo, rever o que já foi feito e deixar o resultado um pouco melhor que o anterior.
 
